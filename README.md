@@ -56,7 +56,7 @@ Flash the firmware over ICSP with a USBasp, using the ICSP pads next to the USB-
 | **High fuse** | `0xFB` (BOD 2.7V, reset pin enabled) |
 
 ```
-avrdude -c usbasp -p t13 -U lfuse:w:0x2a:m -U hfuse:w:0xfb:m -U flash:w:morsetreev3attiny13a.hex
+avrdude -c usbasp -p t13 -U lfuse:w:0x2a:m -U hfuse:w:0xfb:m -U flash:w:morsecodetrainingcard.hex
 ```
 
 **Turn off the power switch or disconnect the battery before programming via ICSP.** This is also printed on the PCB.
