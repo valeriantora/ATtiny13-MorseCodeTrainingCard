@@ -46,7 +46,7 @@ I saw a similar card on [AliExpress](https://www.aliexpress.com/item/10050137719
 
 **Sleep Mode:** After **60 seconds** without a press, all the LEDs turn off and the ATtiny13A goes into deep sleep to save the battery. Press the button to wake it. That first press only wakes the card and **isn't counted** as Morse input, so it won't disturb the letter you are about to enter.
 
-## Fuses & Programming
+## Fuses & Uploading
 
 Flash the firmware over ICSP with a USBasp, using the ICSP pads next to the USB-C port, with this fuse setting.
 
