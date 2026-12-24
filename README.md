@@ -6,7 +6,7 @@ This **Morse Code Training Card** is built for learning Morse code with a single
 
 ## Why I Made This?
 
-I saw a similar card on [AliExpress](https://www.aliexpress.com/item/1005013771954436.html), but I couldn't buy it and have it shipped to my country. So I designed my own, using only parts I already had lying around.
+I saw a similar card on [AliExpress](https://www.aliexpress.com/item/1005013771954436.html), but I couldn't buy it and/or have it shipped to my country. So I designed my own, using only parts I already had lying around.
 
 ## Key Features
 
@@ -14,7 +14,7 @@ I saw a similar card on [AliExpress](https://www.aliexpress.com/item/10050137719
 * **Visual Morse Tree:** Every letter has its own LED, and the route you took stays lit.
 * **Two Operating Modes:** A free mode for exploring the tree and a practice mode that quizzes you on random letters.
 * **Shift Register LED Control:** The ATtiny13A has very few I/O pins, so four **74HC595** shift registers are used to drive all the LEDs.
-* **Protected LiPo Power:** A **TP4057** charges the battery over USB-C, while a **DW01 + 8205** pair protects the cell from over charge, over discharge and short circuit.
+* **Protected LiPo Power:** A **TP4057** charges the battery over USB-C, while a **DW01 + 8205** combo protects the cell from over charge, over discharge and short circuit.
 * **Auto Sleep:** After 60 seconds without a press, all LEDs turn off and the chip enters its deep sleep, which saves the battery.
 * **Power and Buzzer Switches:** Two separate slide switches on the edge of the card, so you can mute the buzzer without turning the card off.
 * **Magnet Closed Case:** A sandwich of top case, PCB and bottom case held together by 3x1 mm neodymium magnets.
@@ -44,7 +44,7 @@ I saw a similar card on [AliExpress](https://www.aliexpress.com/item/10050137719
 
 **Practice Mode:** Hold the button for about **2 seconds** and the "START" LED blinks **3 times** to show you are in practice mode. The card then picks a random letter and blinks its pad, and you tap the code for it. A **correct answer** gives 3 blinks and beeps, then a new letter. A **wrong answer** gives a long buzz and flashes every LED, and you try the same letter again until you get it right. To leave practice mode, hold the button for 2 seconds again. The "START" LED blinks **once** and the card goes back to free mode.
 
-**Sleep Mode:** After **60 seconds** without a press, all the LEDs turn off and the ATtiny13A goes into deepest sleep to save the battery. Press the button to wake it. That first press only wakes the card and **isn't counted** as Morse input, so it won't disturb the letter you are about to enter.
+**Sleep Mode:** After **60 seconds** without a press, all the LEDs turn off and the ATtiny13A goes into deep sleep to save the battery. Press the button to wake it. That first press only wakes the card and **isn't counted** as Morse input, so it won't disturb the letter you are about to enter.
 
 ## Fuses & Programming
 
@@ -76,7 +76,7 @@ To complete the full build beyond the main PCB assembly, you will need to source
   <img src="documentation/MorseCodeTrainingCard_assembly.jpg" width="49%" />
 </p>
 
-The enclosure is made of three printed parts: a **top case**, **bottom case** and a small **button cap**. The top case only covers the bottom of the front, around the button and the USB-C port, so the whole LED tree stays visible. The bottom case covers the back and has a pocket for the battery, an opening for the battery connector and cutouts for the two switches on the side. Instead of screws or snap fit tabs, pairs of small **3x1 mm neodymium magnets** in the corners snap everything together, so there is nothing to strip or break and it opens easily for battery changes. The back case is designed around the **402030** battery but i also design for the larger **403040**.
+The enclosure is made of three printed parts: a **top case**, **bottom case** and a small **button cap**. The top case only covers the bottom part of the front, around the button and the USB-C port, so the whole LED tree stays visible. The bottom case covers the back and has a pocket for the battery, an opening for the battery connector and cutouts for the two switches on the side. Instead of screws or snap fit tabs, pairs of small **3x1 mm neodymium magnets** in the corners snap everything together, so there is nothing to strip or break and it opens easily for battery changes. The back case is designed around the **402030** battery but i also design for the larger **403040**.
 
 <p align="center">
   <img src="documentation/MorseCodeTrainingCard_frontbottom.jpg" width="32%" />
